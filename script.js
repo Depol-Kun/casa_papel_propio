@@ -129,9 +129,9 @@ const textoCarta = document.querySelector("#texto-carta");
 const contenidoCompletoCarta = textoCarta.textContent;
 const caracteresCarta = Array.from(contenidoCompletoCarta);
 const partesPosteriores = [
-  document.querySelector(".photo-frame"),
   document.querySelector("#mensaje-amistad"),
-  document.querySelector(".letter-signoff")
+  document.querySelector(".letter-signoff"),
+  document.querySelector(".photo-frame")
 ];
 let cartaAbierta = false;
 
